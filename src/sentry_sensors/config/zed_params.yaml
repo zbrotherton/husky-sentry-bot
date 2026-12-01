@@ -1,5 +1,18 @@
+general:
+  grab_resolution: 'HD720'
+  grab_frame_rate: 30
+  grab_compute_capping_fps: 15.0
+
+  pub_resolution: 'NATIVE'
+  pub_downscale_factor: 2.0
+  pub_frame_rate: 5.0
+
+  enable_image_validity_check: 1
+  publish_status: true
+
 pos_tracking:
   pos_tracking_enabled: true
+  pos_tracking_mode: 'GEN_3'
   imu_fusion: true
 
   publish_tf: false
@@ -9,8 +22,9 @@ pos_tracking:
 
   area_memory: false
   reset_odom_with_loop_closure: false
-  
+
 depth:
+  depth_mode: 'NEURAL_LIGHT'
   publish_point_cloud: true
   point_cloud_freq: 10.0
 
