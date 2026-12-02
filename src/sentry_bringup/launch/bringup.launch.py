@@ -30,6 +30,13 @@ def generate_launch_description():
                  '/sentry_sensors.launch.py']
             )
         ),
+        IncludeLaunchDescription(
+            PythonLaunchDescriptionSource(
+                [FindPackageShare('sentry_diagnostics'),
+                 '/launch',
+                 '/sentry_diagnostics.launch.py']
+            )
+        ),
         Node(
             package='foxglove_bridge',
             executable='foxglove_bridge'

@@ -1,0 +1,30 @@
+jetson_cpu:
+  ros__parameters:
+    warning_percentage: 90
+    window: 1
+    diagnostic_updater.period: 1.0
+
+jetson_ram:
+  ros__parameters:
+    warning_percentage: 85
+    window: 1
+    diagnostic_updater.period: 1.0
+
+jetson_disk:
+  ros__parameters:
+    # Override using disk_path:=/existing/bag/directory at launch.
+    # Launch defaults to the current ROS user's home filesystem.
+    path: '~'
+    free_percent_low: 10
+    free_percent_crit: 5
+    diagnostic_updater.period: 5.0
+
+jetson_sensors:
+  ros__parameters:
+    ignore_fans: false
+    diagnostic_updater.period: 5.0
+
+jetson_ntp:
+  ros__parameters:
+    frequency: 0.2
+

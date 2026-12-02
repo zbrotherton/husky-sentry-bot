@@ -1,0 +1,46 @@
+/**:
+  ros__parameters:
+    sentry:
+      type: diagnostic_aggregator/AnalyzerGroup
+      path: Sentry
+      analyzers:
+        computing:
+          type: diagnostic_aggregator/AnalyzerGroup
+          path: Jetson
+          analyzers:
+            cpu:
+              type: diagnostic_aggregator/GenericAnalyzer
+              path: CPU
+              contains: ['jetson_cpu:']
+              timeout: 5.0
+            ram:
+              type: diagnostic_aggregator/GenericAnalyzer
+              path: RAM
+              contains: ['jetson_ram:']
+              timeout: 5.0
+            disk:
+              type: diagnostic_aggregator/GenericAnalyzer
+              path: Storage
+              contains: ['jetson_disk:']
+              timeout: 20.0
+            hardware:
+              type: diagnostic_aggregator/GenericAnalyzer
+              path: Hardware
+              contains: ['jetson_sensors:']
+              timeout: 20.0
+            time:
+              type: diagnostic_aggregator/GenericAnalyzer
+              path: Clock
+              contains: ['NTP offset from sentry_jetson to ']
+              timeout: 30.0
+        perception:
+          type: diagnostic_aggregator/GenericAnalyzer
+          path: Perception
+          contains: ['zed_node']
+          timeout: 10.0
+        localization:
+          type: diagnostic_aggregator/GenericAnalyzer
+          path: Localization
+          contains: ['ekf_node_local', 'ekf_node_global']
+          timeout: 10.0
+
