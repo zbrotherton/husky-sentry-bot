@@ -1,6 +1,6 @@
 general:
   grab_resolution: 'HD720'
-  grab_frame_rate: 30
+  grab_frame_rate: 15
   grab_compute_capping_fps: 15.0
 
   pub_resolution: 'NATIVE'
