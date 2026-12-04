@@ -4,7 +4,7 @@
     <link name="laser_frame"></link>
 
     <joint name="lidar_joint" type="fixed">
-        <origin xyz="0.3984752 0 0.2638552" rpy="0 0 ${pi}" />
+        <origin xyz="0.221965 0 0.2638552" rpy="0 0 ${pi}" />
         <parent link="base_link"/>
         <child link="laser_frame" />
     </joint>
