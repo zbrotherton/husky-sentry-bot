@@ -24,6 +24,19 @@ pos_tracking:
   area_memory: false
   reset_odom_with_loop_closure: false
 
+region_of_interest:
+  automatic_roi: false
+
+  manual_polygon: '[[0.0,0.0],[1.0,0.0],[1.0,0.8],[0.0,0.8]]'
+
+  apply_to_depth: true
+  apply_to_positional_tracking: true
+  apply_to_object_detection: true
+  apply_to_body_tracking: true
+  apply_to_spatial_mapping: true
+
+  publish_roi_mask: true
+
 depth:
   depth_mode: 'NEURAL_LIGHT'
   publish_point_cloud: true
